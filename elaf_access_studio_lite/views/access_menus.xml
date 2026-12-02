@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_elaf_access_root" name="Access Studio" sequence="95"
+              web_icon="elaf_access_studio_lite,static/description/icon.png"
+              groups="group_access_user"/>
+
+    <menuitem id="menu_elaf_access_dashboard" name="Overview" parent="menu_elaf_access_root"
+              action="elaf_access_dashboard_action" sequence="1"/>
+    <menuitem id="menu_elaf_access_profiles" name="Profiles" parent="menu_elaf_access_root"
+              action="elaf_access_profile_action" sequence="10"/>
+    <menuitem id="menu_elaf_access_comparison" name="Lite vs Pro" parent="menu_elaf_access_root"
+              action="elaf_access_comparison_action" sequence="95"/>
+</odoo>

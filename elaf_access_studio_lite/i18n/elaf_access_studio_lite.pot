@@ -1,0 +1,1809 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* elaf_access_studio_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0-20250909\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 19:00+0000\n"
+"PO-Revision-Date: 2026-12-02 19:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_edition.py:0
+#, python-format
+msgid ""
+"%(feature)s is available in the Pro edition of Access Studio. Open Access "
+"Studio > Lite vs Pro to compare editions."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "%(model)s: no %(ops)s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "%s (copy)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "%s active profile."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "(deleted profile)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.constraint,message:elaf_access_studio_lite.constraint_elaf_access_model_restriction_profile_model_uniq
+msgid "A model can appear only once per profile."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_access_studio_lite.elaf_access_profile_action
+msgid ""
+"A profile groups restrictions (models, menus, read-only, developer mode) and the users they apply to.\n"
+"               Every restriction is enforced on the server."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.constraint,message:elaf_access_studio_lite.constraint_elaf_access_profile_name_uniq
+msgid "A profile with this name already exists."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_res_groups
+msgid "Access Groups"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.actions.client,name:elaf_access_studio_lite.elaf_access_dashboard_action
+#, python-format
+msgid "Access Overview"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_elaf_access_profile
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Access Profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_elaf_access_model_restriction
+msgid "Access Profile: Model Restriction"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.actions.act_window,name:elaf_access_studio_lite.elaf_access_profile_action
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_res_users__elaf_access_profile_ids
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_list
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_search
+msgid "Access Profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.js:0
+#: model:ir.module.category,name:elaf_access_studio_lite.module_category_elaf_access
+#: model:ir.ui.menu,name:elaf_access_studio_lite.menu_elaf_access_root
+#, python-format
+msgid "Access Studio"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_res_groups__elaf_access_profile_id
+msgid "Access Studio Profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_elaf_access_edition
+msgid "Access Studio edition helpers"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Access Studio editions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_elaf_access_engine
+msgid "Access Studio restriction engine"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Access Studio: %s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid ""
+"Access Studio: your profile «%(profile)s» does not allow %(operation)s "
+"%(document)s. Ask an administrator."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Access profiles enforced on the server (UI, RPC, API, imports)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__active
+msgid "Active"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Active Profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Active profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_mail_activity
+msgid "Activity"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid ""
+"Add field-level access, record rules, blocked buttons and reports, a simulator, segregation-of-duties checks,\n"
+"                            an audit log and temporary access with the Pro edition."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Add the users this profile restricts"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "All"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid ""
+"All limits are removed. Your Lite profiles and their history were kept."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__allow_chatter
+msgid "Allow Chatter"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Append-only audit log and denial log"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Ask an Access Studio manager to create one."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Back to overview"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_base
+msgid "Base"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Block buttons, server actions and reports"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "By"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:res.groups,comment:elaf_access_studio_lite.group_access_user
+msgid "Can see the Access Studio dashboard and the profiles (read only)."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Capability"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Change"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Chatter controls"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Chatter controls and UI hiding (filters, group-bys)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__company_ids
+#, python-format
+msgid "Companies"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Company:"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Compare editions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:res.groups,comment:elaf_access_studio_lite.group_access_manager
+msgid "Configures access profiles, their restrictions and their members."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Create a profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_access_studio_lite.elaf_access_profile_action
+msgid "Create your first access profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__create_uid
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__create_date
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Denials"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__deny_export_all
+msgid "Deny Export (all models)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__deny_import_all
+msgid "Deny Import (all models)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Deny export"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Deny import, archive and duplicate"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Deny read / create / modify / delete per model"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__description
+msgid "Description"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_search
+msgid "Developer Mode Disabled"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Developer mode and data"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Developer mode disabled"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__disable_debug
+msgid ""
+"Developer mode is switched off for members, even with ?debug=1 in the URL."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__disable_debug
+msgid "Disable Developer Mode"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Disable developer mode"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Discover Pro"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__display_name
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Effective-access simulator and user comparison"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_mail_thread
+msgid "Email Thread"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Enforced today (your real data)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Every internal user is in a profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid ""
+"Existing profiles keep enforcing when a limit is reached and can always be "
+"edited or removed."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Feature comparison"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Field access: invisible or read-only fields"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Flags"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__hidden_menu_ids
+msgid "Hidden Menus"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Hide menus"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "How upgrading works"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__id
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__id
+msgid "ID"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__message_has_error
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Included"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid ""
+"Install the Pro module (Access Studio) on this database. Your profiles, restrictions, members and history are kept\n"
+"                           and keep enforcing exactly as before, and every Lite limit is removed."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Internal users in at least one profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Internal users no profile restricts"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__user_ids
+msgid "Internal users restricted by this profile."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction____last_update
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__write_uid
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__write_date
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Last login"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Lite"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Lite Edition"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Lite edition limits"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Lite limit reached ("
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Lite usage"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.actions.client,name:elaf_access_studio_lite.elaf_access_comparison_action
+#: model:ir.ui.menu,name:elaf_access_studio_lite.menu_elaf_access_comparison
+#, python-format
+msgid "Lite vs Pro"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Loading access overview…"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Loading…"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Login"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_main_attachment_id
+msgid "Main Attachment"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:res.groups,name:elaf_access_studio_lite.group_access_manager
+msgid "Manager"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_archive
+msgid "Members cannot archive or unarchive records."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__readonly_user
+msgid ""
+"Members cannot create, modify or delete business records. Login, own "
+"preferences, password changes and notifications keep working."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_read
+msgid "Members cannot read or search this model."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_ir_ui_menu
+msgid "Menu"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Menu hidden: %s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Menus"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Menus hidden"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Menus to hide (their sub-menus are hidden too)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__model_id
+#, python-format
+msgid "Model"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model,name:elaf_access_studio_lite.model_ir_model_access
+msgid "Model Access"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__model_restriction_ids
+msgid "Model Restrictions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Model, menu and user restrictions of active profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Models"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Models restricted"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Multi-company"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Multi-company, unlimited profiles and users"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__name
+msgid "Name"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "New profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_archive
+msgid "No Archive"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_create
+msgid "No Create"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_unlink
+msgid "No Delete"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_copy
+msgid "No Duplicate"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_export
+msgid "No Export"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_import
+msgid "No Import"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_write
+msgid "No Modify"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__deny_read
+msgid "No Read"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid ""
+"No access profile yet. Create a profile, add restrictions and users: they "
+"apply immediately."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "No active profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "No change yet"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "No denial in the last 7 days"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "No developer mode"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "No export on any model"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "No import on any model"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "No restriction yet: members can do everything their groups allow."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Not included"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "One"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "One company: every profile applies to the same single company."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Operation"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.ui.menu,name:elaf_access_studio_lite.menu_elaf_access_dashboard
+msgid "Overview"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Point of Sale guards (bundled POS bridge)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Pro"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__elaf_is_pro
+#, python-format
+msgid "Pro Edition"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Pro Edition installed"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Pro capabilities"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Pro edition installed"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__profile_id
+#, python-format
+msgid "Profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Profile changes are recorded here."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Profile created."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Profile templates"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Profile templates and administrator safety check"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid ""
+"Profile «%(profile)s»: the Lite edition applies each profile to exactly one "
+"company. The Pro edition supports multi-company profiles."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Profile «%s» deleted."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.ui.menu,name:elaf_access_studio_lite.menu_elaf_access_profiles
+#, python-format
+msgid "Profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Profiles appear here once created."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Profiles enforcing restrictions now"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Questions:"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+#, python-format
+msgid "Read-only"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__readonly_user
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_search
+msgid "Read-only Users"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__allow_chatter
+msgid ""
+"Read-only members may still post messages, follow records and handle "
+"activities."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Read-only profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Read-only user (chatter allowed)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Read-only user (no chatter)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Read-only users"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Read-only users and disabling developer mode"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid ""
+"Read-only users, disabling developer mode, and denying import, archive or duplicate\n"
+"                                    are part of the Pro edition. See Access Studio &gt; Lite vs Pro."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_edition.py:0
+#, python-format
+msgid ""
+"Read-only users, disabling developer mode, and denying import, archive or "
+"duplicate are available in the Pro edition of Access Studio. Open Access "
+"Studio > Lite vs Pro to compare editions."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid ""
+"Read-only users, disabling developer mode, and denying import, archive or "
+"duplicate need Pro."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Recent changes"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Record rules per profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Refresh"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Restricted models"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__summary_html
+msgid "Restriction Summary"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__restriction_count
+#, python-format
+msgid "Restrictions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Restrictions added:"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Restrictions in Force"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Restrictions in force"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid ""
+"Restrictions of several profiles add up: when one profile denies an operation, it is denied.\n"
+"                                Administrators (Settings group) and the superuser are never restricted."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Restrictions removed:"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "See options"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Segregation of duties rules and report"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Settings changed"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "Summary"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Support:"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__group_id
+msgid "Technical Group"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_model_restriction__model
+msgid "Technical Name"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid ""
+"Technical group of the Access Studio profile «%s». Managed by Access Studio;"
+" do not edit."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__group_id
+msgid ""
+"Technical group owned by this profile. Assigning a user to the profile adds "
+"the user to it."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Temporary access with automatic revoke"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition allows %(limit)s active profile. Archive or delete the "
+"existing profile first. The Pro edition has unlimited profiles."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition covers up to %(limit)s users (this change would cover "
+"%(count)s). Remove a user from the profile first. The Pro edition has no "
+"limit."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition restricts up to %(limit)s models (this change would "
+"restrict %(count)s). The Pro edition has no limit."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid ""
+"The Lite edition works with one company: %(company)s. The Pro edition "
+"supports profiles for several companies."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "The dashboard could not be loaded"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid ""
+"The model %(model)s cannot be restricted: login, the web client or Access "
+"Studio itself depend on it."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__company_ids
+msgid ""
+"The profile applies when the user works in one of these companies. Lite "
+"edition: exactly one company."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__hidden_menu_ids
+msgid "These menus and all their sub-menus are hidden for members."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "This page could not be loaded"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Top denied operations (last 7 days)"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Try again"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Unlimited"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Up to %s restricted models."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Up to %s users."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model,name:elaf_access_studio_lite.model_res_users
+#: model:res.groups,name:elaf_access_studio_lite.group_access_user
+#, python-format
+msgid "User"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "User Restrictions"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__user_ids
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+#, python-format
+msgid "Users"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__user_count
+msgid "Users Count"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Users Covered"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.js:0
+#, python-format
+msgid "Users Without Profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "Users across all profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Users added: %s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "Users covered"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Users of %s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "Users removed: %s"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Users without any profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,field_description:elaf_access_studio_lite.field_elaf_access_profile__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#, python-format
+msgid "What each edition includes, and what Access Studio does for you today."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model:ir.model.fields,help:elaf_access_studio_lite.field_elaf_access_profile__description
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "What this profile is for and who should be in it."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "When"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "Who can do what, enforced on the server."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "You are close to the Lite limits."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_dashboard.py:0
+#, python-format
+msgid "You need the Access Studio / User access right."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.js:0
+#, python-format
+msgid "Your first access profile is enforcing its restrictions on the server."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "active profiles"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "active profiles,"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "archive"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "archiving or unarchiving"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "create"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "creating"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "delete"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "deleting"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "duplicate"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "duplicating"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_access_studio_lite.elaf_access_profile_view_form
+msgid "e.g. Cashier"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "export"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "exporting"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "import"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "importing"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid ""
+"models).\n"
+"                        Existing profiles keep enforcing their restrictions and can always be edited or removed."
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "modify"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "modifying"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "modifying this field of"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "of"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "posting messages or scheduling activities on"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_profile.py:0
+#, python-format
+msgid "read"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "reading"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "reading this field of"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "restricted models"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-python
+#: code:addons/elaf_access_studio_lite/models/access_engine.py:0
+#, python-format
+msgid "running this action on"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "users"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "users without profile"
+msgstr ""
+
+#. module: elaf_access_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_access_studio_lite/static/src/comparison/access_comparison.xml:0
+#: code:addons/elaf_access_studio_lite/static/src/dashboard/access_dashboard.xml:0
+#, python-format
+msgid "users,"
+msgstr ""
