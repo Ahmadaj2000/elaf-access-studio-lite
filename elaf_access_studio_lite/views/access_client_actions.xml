@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="elaf_access_dashboard_action" model="ir.actions.client">
+        <field name="name">Access Overview</field>
+        <field name="tag">elaf_access_studio_lite.dashboard</field>
+    </record>
+
+    <record id="elaf_access_comparison_action" model="ir.actions.client">
+        <field name="name">Lite vs Pro</field>
+        <field name="tag">elaf_access_studio_lite.comparison</field>
+    </record>
+</odoo>

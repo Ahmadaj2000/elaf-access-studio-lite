@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_access_studio_lite.Dashboard" owl="1">
+        <div class="o_elaf_access_dashboard o_action">
+            <div class="o_elaf_access_header">
+                <div>
+                    <h1>
+                        Access Overview
+                        <t t-if="state.data">
+                            <span t-if="usage.is_pro" class="o_elaf_access_badge">Pro Edition</span>
+                            <span t-else="" class="o_elaf_access_badge lite">Lite Edition</span>
+                        </t>
+                    </h1>
+                    <p class="o_elaf_access_subtitle">Who can do what, enforced on the server.</p>
+                </div>
+                <div class="o_elaf_access_filters">
+                    <button t-if="state.data and state.data.is_manager" class="btn btn-sm btn-primary" t-on-click="newProfile">
+                        New profile
+                    </button>
+                    <button class="btn btn-sm btn-secondary" t-on-click="() => this.load()" title="Refresh">
+                        <i class="fa fa-refresh" aria-hidden="true"/> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <div t-if="state.loading and !state.data" class="o_elaf_access_state">
+                <i class="fa fa-circle-o-notch fa-spin fa-2x mb-2" aria-hidden="true"/>
+                <div class="o_elaf_access_state_title">Loading access overview…</div>
+            </div>
+
+            <div t-elif="state.error" class="o_elaf_access_state error">
+                <div class="o_elaf_access_state_title">The dashboard could not be loaded</div>
+                <p t-esc="state.error"/>
+                <button class="btn btn-secondary btn-sm" t-on-click="() => this.load()">Try again</button>
+            </div>
+
+            <t t-elif="state.data">
+                <t t-set="d" t-value="state.data"/>
+
+                <div t-if="d.milestone === 'exhausted'" class="o_elaf_access_banner bad" role="alert">
+                    <span>
+                        Lite limit reached (<t t-esc="usage.profiles_used"/>/<t t-esc="usage.profiles_limit"/> active profiles, <t t-esc="usage.users_used"/>/<t t-esc="usage.users_limit"/> users, <t t-esc="usage.models_used"/>/<t t-esc="usage.models_limit"/> models).
+                        <t>Existing profiles keep enforcing their restrictions and can always be edited or removed.</t>
+                    </span>
+                    <button class="btn btn-sm btn-primary" t-on-click="openComparison">See options</button>
+                </div>
+                <div t-elif="d.milestone === 'warn'" class="o_elaf_access_banner warn" role="status">
+                    <span>You are close to the Lite limits.</span>
+                    <button class="btn btn-sm btn-secondary" t-on-click="openComparison">Compare editions</button>
+                </div>
+
+                <div t-if="!d.profiles.length" class="o_elaf_access_banner" role="status">
+                    <span>No access profile yet. Create a profile, add restrictions and users: they apply immediately.</span>
+                    <button t-if="d.is_manager" class="btn btn-sm btn-primary" t-on-click="newProfile">Create a profile</button>
+                    <span t-else="" class="text-muted">Ask an Access Studio manager to create one.</span>
+                </div>
+
+                <div class="o_elaf_access_kpis">
+                    <t t-foreach="d.kpis" t-as="kpi" t-key="kpi.key">
+                        <div t-attf-class="o_elaf_access_kpi {{ kpi.tone ? 'is-' + kpi.tone : '' }}" role="button" tabindex="0"
+                             t-att-title="kpi.hint" t-on-click="() => this.openKpi(kpi)" t-on-keydown="(ev) => this.onKpiKey(ev, kpi)">
+                            <div class="o_elaf_access_kpi_label" t-esc="kpi.label"/>
+                            <div class="o_elaf_access_kpi_value" t-esc="kpi.display"/>
+                            <div class="o_elaf_access_kpi_hint" t-esc="kpi.hint"/>
+                        </div>
+                    </t>
+                </div>
+
+                <div class="o_elaf_access_grid">
+                    <div class="o_elaf_access_card">
+                        <h2>Profiles</h2>
+                        <div t-if="!d.profiles.length" class="o_elaf_access_state py-4">
+                            <div class="o_elaf_access_state_title">No active profile</div>
+                            <div>Profiles appear here once created.</div>
+                        </div>
+                        <div t-else="" class="o_elaf_access_table_wrap">
+                            <table class="o_elaf_access_table">
+                                <thead><tr><th>Profile</th><th class="num">Users</th><th class="num">Restrictions</th><th>Flags</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.profiles" t-as="p" t-key="p.id" class="o_elaf_access_clickable"
+                                        t-on-click="() => this.openRecord('elaf.access.profile', p.id)">
+                                        <td t-esc="p.name"/>
+                                        <td class="num" t-esc="p.users"/>
+                                        <td class="num" t-esc="p.restrictions"/>
+                                        <td>
+                                            <span t-if="p.readonly" class="o_elaf_access_pill warn">Read-only</span>
+                                            <span t-if="p.nodebug" class="o_elaf_access_pill">No developer mode</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_access_card">
+                        <h2>Users without any profile</h2>
+                        <div t-if="!d.uncovered.length" class="o_elaf_access_state py-4">
+                            <div class="o_elaf_access_state_title">Every internal user is in a profile</div>
+                        </div>
+                        <div t-else="" class="o_elaf_access_table_wrap">
+                            <table class="o_elaf_access_table">
+                                <thead><tr><th>User</th><th>Login</th><th>Last login</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.uncovered" t-as="u" t-key="u.id" class="o_elaf_access_clickable"
+                                        t-on-click="() => this.openRecord('res.users', u.id)">
+                                        <td t-esc="u.name"/>
+                                        <td t-esc="u.login"/>
+                                        <td t-esc="u.last_login or '—'"/>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="mt-2" t-if="d.uncovered_count > d.uncovered.length">
+                                <a href="#" t-on-click.prevent="openUncovered">All <t t-esc="d.uncovered_count"/> users without profile</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_access_card">
+                        <h2>Recent changes</h2>
+                        <div t-if="!d.recent.length" class="o_elaf_access_state py-4">
+                            <div class="o_elaf_access_state_title">No change yet</div>
+                            <div>Profile changes are recorded here.</div>
+                        </div>
+                        <div t-else="" class="o_elaf_access_table_wrap">
+                            <table class="o_elaf_access_table">
+                                <thead><tr><th>When</th><th>Profile</th><th>Change</th><th>By</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.recent" t-as="r" t-key="r.id"
+                                        t-att-class="r.profile_id ? 'o_elaf_access_clickable' : ''"
+                                        t-on-click="() => r.profile_id and this.openRecord('elaf.access.profile', r.profile_id)">
+                                        <td t-esc="r.date"/>
+                                        <td t-esc="r.profile"/>
+                                        <td t-esc="r.what"/>
+                                        <td t-esc="r.who"/>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_access_card" t-if="d.pro_panels.top_denied">
+                        <h2>Top denied operations (last 7 days)</h2>
+                        <div t-if="!d.pro_panels.top_denied.length" class="o_elaf_access_state py-4">
+                            <div class="o_elaf_access_state_title">No denial in the last 7 days</div>
+                        </div>
+                        <div t-else="" class="o_elaf_access_table_wrap">
+                            <table class="o_elaf_access_table">
+                                <thead><tr><th>Model</th><th>Operation</th><th class="num">Denials</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.pro_panels.top_denied" t-as="t" t-key="t_index">
+                                        <td t-esc="t.model"/>
+                                        <td t-esc="t.operation"/>
+                                        <td class="num" t-esc="t.count"/>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_access_card" t-if="usage.caps_enabled">
+                        <h2>Lite usage</h2>
+                        <div><strong t-esc="usage.profiles_used"/> of <t t-esc="usage.profiles_limit"/> active profiles</div>
+                        <div t-attf-class="o_elaf_access_progress {{ toneOf(usage.profiles_pct) }}" role="progressbar"
+                             t-att-aria-valuenow="usage.profiles_pct" aria-valuemin="0" aria-valuemax="100">
+                            <div t-att-style="barStyle(usage.profiles_pct)"/>
+                        </div>
+                        <div class="mt-2"><strong t-esc="usage.users_used"/> of <t t-esc="usage.users_limit"/> users</div>
+                        <div t-attf-class="o_elaf_access_progress {{ toneOf(usage.users_pct) }}" role="progressbar"
+                             t-att-aria-valuenow="usage.users_pct" aria-valuemin="0" aria-valuemax="100">
+                            <div t-att-style="barStyle(usage.users_pct)"/>
+                        </div>
+                        <div class="mt-2"><strong t-esc="usage.models_used"/> of <t t-esc="usage.models_limit"/> restricted models</div>
+                        <div t-attf-class="o_elaf_access_progress {{ toneOf(usage.models_pct) }}" role="progressbar"
+                             t-att-aria-valuenow="usage.models_pct" aria-valuemin="0" aria-valuemax="100">
+                            <div t-att-style="barStyle(usage.models_pct)"/>
+                        </div>
+                        <div class="text-muted small" t-if="usage.company">Company: <t t-esc="usage.company"/></div>
+                        <div class="mt-3">
+                            <button class="btn btn-sm btn-secondary" t-on-click="openComparison">Lite vs Pro</button>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_access_card" t-if="d.locked_features.length">
+                        <h2>Pro capabilities</h2>
+                        <ul class="o_elaf_access_locked_list">
+                            <li t-foreach="d.locked_features" t-as="feat" t-key="feat_index">
+                                <i class="fa fa-lock mr-1" aria-hidden="true"/><t t-esc="feat"/><span class="o_elaf_access_lock">Pro</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-sm btn-link px-0 mt-2" t-on-click="openComparison">Compare editions</button>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>
