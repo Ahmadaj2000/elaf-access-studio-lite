@@ -1,0 +1,268 @@
+<section class="container" style="font-family:-apple-system, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, Arial, sans-serif; color:#1F2933; font-size:16px">
+
+  <div class="row">
+    <div class="col-12 text-center">
+      <img src="banner.png" alt="Access Studio Lite banner" class="img-fluid rounded border mb-4">
+      <h1 class="mb-2" style="color:#1F2933; font-size:32px; font-weight:700">Access Studio Lite</h1>
+      <p class="mb-2" style="color:#5f3dc4; font-size:14px; font-weight:600">LITE EDITION</p>
+      <p class="lead mb-3" style="color:#52606D">Access profiles whose restrictions are enforced by the Odoo server, not just hidden in the interface: deny read, create, modify or delete per model, deny export and hide menus. The same rule applies to screens, keyboard shortcuts, JSON-RPC calls from the web client and the external API.</p>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#6741d9">Enforced on the server</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#6741d9">Deny wins across profiles</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#6741d9">Clear error messages</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#6741d9">English and Arabic</span>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #6741d9">
+        <p class="mb-1" style="color:#5f3dc4; font-size:28px; font-weight:700">1</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">Not just hidden</h3>
+        <p class="mb-0" style="color:#52606D">Many access apps hide a button and stop there. Access Studio checks every operation in the server, so a hidden action cannot be reached with the keyboard, a URL or an RPC call.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #6741d9">
+        <p class="mb-1" style="color:#5f3dc4; font-size:28px; font-weight:700">2</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">One profile, clear rules</h3>
+        <p class="mb-0" style="color:#52606D">Group users in a profile and tick what they may not do, model by model. Hidden menus are never sent to their browser.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #6741d9">
+        <p class="mb-1" style="color:#5f3dc4; font-size:28px; font-weight:700">3</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">Try it, then grow</h3>
+        <p class="mb-0" style="color:#52606D">Lite is free and small on purpose. The Pro edition installs on top, keeps every profile and adds fields, record rules, buttons, simulation, audit and more.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S01.png" alt="Overview: profiles, users without a profile, recent changes" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Overview: profiles, users without a profile, recent changes</p>
+    </div>
+  </div>
+
+  <h2 id="problems" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">The problem</h2>
+  <ul>
+    <li class="mb-2">Standard Odoo groups are broad: a salesperson who may sell can usually also delete orders or export the customer list.</li>
+    <li class="mb-2">Hiding a button in a view does not stop the same operation from a keyboard shortcut, an import or an API call.</li>
+    <li class="mb-2">Menus for configuration screens distract users who should never open them.</li>
+  </ul>
+
+  <h2 id="features" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Key features</h2>
+  <div class="row">
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Access profiles</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">A profile owns a technical group; adding a user to the profile adds the user to that group. Changes take effect immediately.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Deny model operations</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Per model: no read, no create, no modify, no delete. Checked in Odoo&#39;s access-rights gate, so every ORM path is covered and the matching buttons disappear.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Deny export</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Per model or for all models. Refused in the export method itself, which also serves the CSV and Excel export routes.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Hide menus</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Hidden menus and their sub-menus are removed on the server and never sent to the members&#39; browsers.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Clear, translated messages</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">A refused operation names the profile that denies it, so users know whom to ask. English and Arabic included.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Overview and history</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Dashboard with active profiles, users covered, users without any profile and recent changes; every change is kept in the profile chatter; a summary per profile.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="lite-limits" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Lite edition limits</h2>
+  <div class="p-3 mb-3" style="border-left:4px solid #6741d9">
+    <p class="mb-2">This free edition is fully functional within the limits below. Please review them before installing.</p>
+    <ul class="mb-0">
+      <li class="mb-1">1 active profile.</li>
+      <li class="mb-1">Up to 3 users across all profiles.</li>
+      <li class="mb-1">Up to 5 restricted models.</li>
+      <li class="mb-1">One company: every profile applies to the same single company.</li>
+      <li class="mb-1">Restriction types: deny read, create, modify and delete per model, deny export, hide menus.</li>
+      <li class="mb-1">Read-only users, disabling developer mode, and denying import, archive or duplicate are Pro options; Lite shows them locked.</li>
+      <li class="mb-1">When a limit is reached, existing profiles keep enforcing their restrictions and can always be edited, reduced, archived or deleted. Only increases are refused.</li>
+    </ul>
+  </div>
+
+  <h2 id="screenshots" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Screenshots</h2>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S02.png" alt="Deny read, create, modify, delete and export per model" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Deny read, create, modify, delete and export per model</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S03.png" alt="Lite usage card: 1 of 1 profile, 2 of 3 users, 3 of 5 models, and the Pro capabilities" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Lite usage card: 1 of 1 profile, 2 of 3 users, 3 of 5 models, and the Pro capabilities</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S04.png" alt="Lite vs Pro page with figures computed from your own data" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Lite vs Pro page with figures computed from your own data</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S05.png" alt="Feature comparison inside the app" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Feature comparison inside the app</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S06.png" alt="Pro options are visible but locked in Lite" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Pro options are visible but locked in Lite</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/ASL-S07.png" alt="Profile members and change history in the chatter" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Profile members and change history in the chatter</p>
+    </div>
+  </div>
+
+  <h2 id="use-cases" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Use cases</h2>
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <div class="p-3" style="border-left:4px solid #6741d9">
+        <h3 class="mb-1" style="color:#1F2933; font-size:17px; font-weight:600">Sales desk</h3>
+        <p class="mb-0" style="color:#52606D">Salespeople may sell but not delete orders or customers, not export orders, and not change products; configuration menus are hidden.</p>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="p-3" style="border-left:4px solid #6741d9">
+        <h3 class="mb-1" style="color:#1F2933; font-size:17px; font-weight:600">Protect the customer list</h3>
+        <p class="mb-0" style="color:#52606D">Deny export of contacts for a small team, even when someone calls the export from the API.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="how-it-works" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">How it works</h2>
+  <ol>
+    <li class="mb-2">Open Access Studio &gt; Profiles and create a profile for one company.</li>
+    <li class="mb-2">Add the users, then the models with what they may not do, and the menus to hide.</li>
+    <li class="mb-2">Save: the restrictions apply at once, in every path. A refused operation shows a message naming the profile.</li>
+    <li class="mb-2">Follow usage on the Overview and compare editions on the Lite vs Pro page.</li>
+  </ol>
+
+  <h2 id="security" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Security and privacy</h2>
+  <ul>
+    <li class="mb-2">Groups: Access Studio / User (overview, read) and Access Studio / Manager (the only group that may configure profiles).</li>
+    <li class="mb-2">The superuser and members of the Settings group (administrators) are never restricted, so a profile cannot lock you out.</li>
+    <li class="mb-2">Restrictions of several profiles add up: when one profile denies an operation, it is denied.</li>
+    <li class="mb-2">Uninstalling removes the technical groups and the enforcement cleanly.</li>
+    <li class="mb-2">All data stays in your Odoo database. The module makes no external network calls and sends no e-mail.</li>
+  </ul>
+
+  <h2 id="editions" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Lite and Pro editions</h2>
+  <div class="table-responsive">
+    <table class="table table-bordered table-sm">
+      <thead>
+        <tr>
+          <th scope="col">Capability</th>
+          <th scope="col" class="text-center">Lite (free)</th>
+          <th scope="col" class="text-center">Pro</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Restrictions enforced on the server (screens, keyboard, JSON-RPC, external API)</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Deny read, create, modify, delete per model</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Deny export</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Hide menus</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Active profiles</td><td class="text-center">1</td><td class="text-center">No cap</td></tr>
+        <tr><td>Users across all profiles</td><td class="text-center">Up to 3</td><td class="text-center">No cap</td></tr>
+        <tr><td>Restricted models</td><td class="text-center">Up to 5</td><td class="text-center">No cap</td></tr>
+        <tr><td>Companies</td><td class="text-center">One company</td><td class="text-center">Multi-company</td></tr>
+        <tr><td>Read-only users</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Disable developer mode</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Deny import, archive and duplicate</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Field access: invisible or read-only fields</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Record rules per profile</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Block buttons, server actions and reports</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Chatter controls</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Effective-access simulator and user comparison</td><td class="text-center">Current profile summary only</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Segregation of duties</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Append-only audit log and denial log</td><td class="text-center">Profile chatter history</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Temporary access with automatic revoke</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Profile templates and administrator safety check</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Point of Sale guards (bundled POS bridge)</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="color:#52606D; font-size:14px">A Pro edition is available. It is installed on top of Lite and keeps all Lite profiles, restrictions, members and history.</p>
+
+  <h2 id="installation" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Installation</h2>
+  <ol>
+    <li class="mb-2">Install the module from the Odoo Apps menu (or copy it into your addons path and update the apps list).</li>
+    <li class="mb-2">Give the people who configure access the Access Studio / Manager group under Settings &gt; Users.</li>
+    <li class="mb-2">Open Access Studio and create your profile.</li>
+  </ol>
+
+  <h2 id="compatibility" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Compatibility</h2>
+  <div class="table-responsive">
+    <table class="table table-sm">
+      <tbody>
+        <tr><th scope="row">Supported Odoo versions</th><td>18.0 (this package)</td></tr>
+        <tr><th scope="row">Community / Enterprise</th><td>Odoo 18.0 Community Edition (tested). Enterprise Edition has not been tested.</td></tr>
+        <tr><th scope="row">Hosting</th><td>On-premise and Odoo.sh. Not available on Odoo Online, which does not run third-party Python modules.</td></tr>
+        <tr><th scope="row">Dependencies</th><td>Base, Web, Discuss</td></tr>
+        <tr><th scope="row">License</th><td>LGPL-3</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="configuration" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Configuration</h2>
+  <ul>
+    <li class="mb-2">Access Studio &gt; Profiles: name, company, users, model restrictions, hidden menus.</li>
+    <li class="mb-2">Access Studio &gt; Overview: usage of the Lite limits and users without a profile.</li>
+    <li class="mb-2">Access Studio &gt; Lite vs Pro: what each edition includes.</li>
+  </ul>
+
+  <h2 id="faq" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Frequently asked questions</h2>
+  <h4 class="mt-3 mb-1" style="color:#1F2933; font-size:17px; font-weight:600">Is a denied operation only hidden?</h4>
+  <p style="color:#52606D">No. The server refuses it, whether it comes from a button, a keyboard shortcut, a JSON-RPC call or the external API. Hiding the button is a side effect.</p>
+  <h4 class="mt-3 mb-1" style="color:#1F2933; font-size:17px; font-weight:600">Can I lock out the administrator?</h4>
+  <p style="color:#52606D">No. The superuser and members of the Settings group are never restricted by Lite profiles.</p>
+  <h4 class="mt-3 mb-1" style="color:#1F2933; font-size:17px; font-weight:600">What happens at a limit?</h4>
+  <p style="color:#52606D">Adding a second active profile, a fourth user or a sixth model is refused with a clear message. Existing restrictions keep working and can be changed or removed.</p>
+  <h4 class="mt-3 mb-1" style="color:#1F2933; font-size:17px; font-weight:600">Does installing Pro keep my profile?</h4>
+  <p style="color:#52606D">Yes. Pro depends on Lite and extends it in place; profiles, members, restrictions and history are kept and keep enforcing.</p>
+
+  <h2 id="support" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Support</h2>
+  <p>Community support, best effort. Contact: <a href="mailto:info@elaf-development.com">info@elaf-development.com</a></p>
+
+  <h2 id="limitations" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #6741d9; padding-bottom:8px">Known limitations</h2>
+  <ul>
+    <li class="mb-2">Direct SQL access to the database is not controlled by any Odoo module, including this one.</li>
+    <li class="mb-2">Administrators (Settings group) are not restricted in Lite.</li>
+    <li class="mb-2">Single company in Lite.</li>
+    <li class="mb-2">Not available on Odoo Online (third-party Python modules are not supported there).</li>
+  </ul>
+
+  <div class="mt-5 pt-3 border-top text-center" style="color:#52606D; font-size:13px">
+    <p class="mb-1">Access Studio Lite 18.0.1.0.0</p>
+    <p class="mb-1">Initial release for Odoo 18.0.</p>
+  </div>
+</section>
