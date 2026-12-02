@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="elaf_access_profile_view_list" model="ir.ui.view">
+        <field name="name">elaf.access.profile.list</field>
+        <field name="model">elaf.access.profile</field>
+        <field name="arch" type="xml">
+            <tree string="Access Profiles">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="company_ids" widget="many2many_tags" groups="base.group_multi_company"/>
+                <field name="user_count"/>
+                <field name="restriction_count"/>
+                <field name="readonly_user" optional="show"/>
+                <field name="disable_debug" optional="show"/>
+                <field name="active" column_invisible="True"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="elaf_access_profile_view_form" model="ir.ui.view">
+        <field name="name">elaf.access.profile.form</field>
+        <field name="model">elaf.access.profile</field>
+        <field name="arch" type="xml">
+            <form string="Access Profile">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_users" type="object" class="oe_stat_button" icon="fa-users">
+                            <field name="user_count" widget="statinfo" string="Users"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Cashier"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="restriction_count"/>
+                            <field name="group_id" groups="base.group_no_one"/>
+                        </group>
+                    </group>
+                    <field name="description" placeholder="What this profile is for and who should be in it."/>
+                    <notebook>
+                        <page string="Users" name="users">
+                            <field name="user_ids" widget="many2many_tags" options="{'no_create': True}"
+                                   placeholder="Add the users this profile restricts"/>
+                            <p class="text-muted mt-2">
+                                Restrictions of several profiles add up: when one profile denies an operation, it is denied.
+                                Administrators (Settings group) and the superuser are never restricted.
+                            </p>
+                        </page>
+                        <page string="Models" name="models">
+                            <field name="model_restriction_ids">
+                                <tree editable="bottom">
+                                    <field name="model_id" options="{'no_create': True}"/>
+                                    <field name="model" optional="hide"/>
+                                    <field name="deny_read"/>
+                                    <field name="deny_create"/>
+                                    <field name="deny_write"/>
+                                    <field name="deny_unlink"/>
+                                    <field name="deny_export"/>
+                                    <field name="deny_import" readonly="not parent.elaf_is_pro and not deny_import"/>
+                                    <field name="deny_archive" readonly="not parent.elaf_is_pro and not deny_archive"/>
+                                    <field name="deny_copy" readonly="not parent.elaf_is_pro and not deny_copy"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Menus" name="menus">
+                            <field name="hidden_menu_ids" widget="many2many_tags" options="{'no_create': True}"
+                                   placeholder="Menus to hide (their sub-menus are hidden too)"/>
+                        </page>
+                        <page string="User Restrictions" name="user_restrictions">
+                            <group>
+                                <div class="alert alert-info" role="status" colspan="2" invisible="elaf_is_pro">
+                                    Read-only users, disabling developer mode, and denying import, archive or duplicate
+                                    are part of the Pro edition. See Access Studio &gt; Lite vs Pro.
+                                </div>
+                                <field name="elaf_is_pro" invisible="1"/>
+                                <group string="Read-only" name="readonly">
+                                    <field name="readonly_user" readonly="not elaf_is_pro and not readonly_user"/>
+                                    <field name="allow_chatter" invisible="not readonly_user"/>
+                                </group>
+                                <group string="Developer mode and data" name="data">
+                                    <field name="disable_debug" readonly="not elaf_is_pro and not disable_debug"/>
+                                    <field name="deny_export_all"/>
+                                    <field name="deny_import_all" readonly="not elaf_is_pro and not deny_import_all"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Summary" name="summary">
+                            <field name="summary_html" readonly="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="elaf_access_profile_view_search" model="ir.ui.view">
+        <field name="name">elaf.access.profile.search</field>
+        <field name="model">elaf.access.profile</field>
+        <field name="arch" type="xml">
+            <search string="Access Profiles">
+                <field name="name"/>
+                <field name="user_ids"/>
+                <filter name="readonly" string="Read-only Users" domain="[('readonly_user', '=', True)]"/>
+                <filter name="nodebug" string="Developer Mode Disabled" domain="[('disable_debug', '=', True)]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="elaf_access_profile_action" model="ir.actions.act_window">
+        <field name="name">Access Profiles</field>
+        <field name="res_model">elaf.access.profile</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first access profile</p>
+            <p>A profile groups restrictions (models, menus, read-only, developer mode) and the users they apply to.
+               Every restriction is enforced on the server.</p>
+        </field>
+    </record>
+</odoo>

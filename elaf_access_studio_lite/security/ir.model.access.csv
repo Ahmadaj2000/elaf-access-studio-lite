@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_elaf_access_profile_user,elaf.access.profile user,model_elaf_access_profile,group_access_user,1,0,0,0
+access_elaf_access_profile_manager,elaf.access.profile manager,model_elaf_access_profile,group_access_manager,1,1,1,1
+access_elaf_access_model_restriction_user,elaf.access.model.restriction user,model_elaf_access_model_restriction,group_access_user,1,0,0,0
+access_ir_model_elaf_access_user,ir.model read for Access Studio users,base.model_ir_model,group_access_user,1,0,0,0
+access_elaf_access_model_restriction_manager,elaf.access.model.restriction manager,model_elaf_access_model_restriction,group_access_manager,1,1,1,1

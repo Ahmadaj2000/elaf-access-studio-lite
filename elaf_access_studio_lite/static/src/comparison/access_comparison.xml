@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_access_studio_lite.Comparison">
+        <div class="o_elaf_access_dashboard o_action">
+            <div class="o_elaf_access_header">
+                <div>
+                    <h1>
+                        Access Studio editions
+                        <t t-if="state.data">
+                            <span t-if="state.data.usage.is_pro" class="o_elaf_access_badge">Pro Edition installed</span>
+                            <span t-else="" class="o_elaf_access_badge lite">Lite Edition</span>
+                        </t>
+                    </h1>
+                    <p class="o_elaf_access_subtitle">What each edition includes, and what Access Studio does for you today.</p>
+                </div>
+                <div class="o_elaf_access_filters">
+                    <button class="btn btn-sm btn-secondary" t-on-click="openDashboard">Back to overview</button>
+                </div>
+            </div>
+
+            <div t-if="state.loading and !state.data" class="o_elaf_access_state">
+                <i class="fa fa-circle-o-notch fa-spin fa-2x mb-2" aria-hidden="true"/>
+                <div class="o_elaf_access_state_title">Loading…</div>
+            </div>
+            <div t-elif="state.error" class="o_elaf_access_state error">
+                <div class="o_elaf_access_state_title">This page could not be loaded</div>
+                <p t-esc="state.error"/>
+                <button class="btn btn-secondary btn-sm" t-on-click="() => this.load()">Try again</button>
+            </div>
+            <t t-elif="state.data">
+                <t t-set="d" t-value="state.data"/>
+                <div class="o_elaf_access_grid">
+                    <div class="o_elaf_access_card">
+                        <h2>Enforced today (your real data)</h2>
+                        <div class="o_elaf_access_value_grid">
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.profiles"/><span>Active profiles</span></div>
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.users"/><span>Users covered</span></div>
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.restrictions"/><span>Restrictions in force</span></div>
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.models"/><span>Models restricted</span></div>
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.menus"/><span>Menus hidden</span></div>
+                            <div class="o_elaf_access_value"><strong t-esc="d.value.readonly"/><span>Read-only profiles</span></div>
+                        </div>
+                        <p class="mt-3 mb-0" t-if="!d.usage.is_pro">
+                            Add field-level access, record rules, blocked buttons and reports, a simulator, segregation-of-duties checks,
+                            an audit log and temporary access with the Pro edition.
+                        </p>
+                    </div>
+                    <div class="o_elaf_access_card" t-if="!d.usage.is_pro">
+                        <h2>Lite edition limits</h2>
+                        <ul class="mb-2">
+                            <li t-foreach="d.limits" t-as="limit" t-key="limit_index" t-esc="limit"/>
+                        </ul>
+                        <div t-if="d.usage.caps_enabled">
+                            <strong t-esc="d.usage.profiles_used"/> of <t t-esc="d.usage.profiles_limit"/> active profiles,
+                            <strong t-esc="d.usage.users_used"/> of <t t-esc="d.usage.users_limit"/> users,
+                            <strong t-esc="d.usage.models_used"/> of <t t-esc="d.usage.models_limit"/> restricted models
+                            <div t-attf-class="o_elaf_access_progress {{ d.usage.tone }}" role="progressbar"
+                                 t-att-aria-valuenow="d.usage.pct" aria-valuemin="0" aria-valuemax="100">
+                                <div t-attf-style="width: {{ d.usage.pct }}%"/>
+                            </div>
+                        </div>
+                        <h2 class="mt-3">How upgrading works</h2>
+                        <p>Install the Pro module (Access Studio) on this database. Your profiles, restrictions, members and history are kept
+                           and keep enforcing exactly as before, and every Lite limit is removed.</p>
+                        <a class="btn btn-primary" t-att-href="d.pro_url" target="_blank" rel="noopener noreferrer">Discover Pro</a>
+                        <p class="text-muted small mt-2 mb-0">Questions: <a t-attf-href="mailto:{{ d.support_email }}" t-esc="d.support_email"/></p>
+                    </div>
+                    <div class="o_elaf_access_card" t-else="">
+                        <h2>Pro edition installed</h2>
+                        <p>All limits are removed. Your Lite profiles and their history were kept.</p>
+                        <p class="text-muted small mb-0">Support: <a t-attf-href="mailto:{{ d.support_email }}" t-esc="d.support_email"/></p>
+                    </div>
+                </div>
+                <div class="o_elaf_access_card mt-3">
+                    <h2>Feature comparison</h2>
+                    <div class="o_elaf_access_table_wrap">
+                        <table class="o_elaf_access_table">
+                            <thead><tr><th>Capability</th><th>Lite</th><th>Pro</th></tr></thead>
+                            <tbody>
+                                <tr t-foreach="d.features" t-as="f" t-key="f_index">
+                                    <td>
+                                        <t t-esc="f.label"/>
+                                        <span t-if="f.lite === false and !d.usage.is_pro" class="o_elaf_access_lock"><i class="fa fa-lock" aria-hidden="true"/> Pro</span>
+                                    </td>
+                                    <td>
+                                        <t t-if="isBool(f.lite)">
+                                            <span t-if="f.lite" class="o_elaf_access_check" aria-label="Included">✓</span>
+                                            <span t-else="" class="o_elaf_access_dash" aria-label="Not included">—</span>
+                                        </t>
+                                        <t t-else="" t-esc="f.lite"/>
+                                    </td>
+                                    <td>
+                                        <t t-if="isBool(f.pro)">
+                                            <span t-if="f.pro" class="o_elaf_access_check" aria-label="Included">✓</span>
+                                            <span t-else="" class="o_elaf_access_dash" aria-label="Not included">—</span>
+                                        </t>
+                                        <t t-else="" t-esc="f.pro"/>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>
